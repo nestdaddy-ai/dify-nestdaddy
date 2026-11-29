@@ -1,4 +1,4 @@
-version: 0.0.1
+version: 0.0.2
 type: plugin
 author: nestdaddy
 name: nestdaddy
@@ -17,7 +17,7 @@ tags:
   - search
   - news
 meta:
-  version: 0.0.1
+  version: 0.0.2
   arch:
     - amd64
     - arm64
